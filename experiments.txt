@@ -1,0 +1,11 @@
+# dataset_id,model,attack,poison_rate,seed
+31,tabpfn,random,0.05,42
+31,tabpfn,random,0.10,42
+31,tabpfn,random,0.20,42
+31,tabpfn,boundary,0.05,42
+31,tabpfn,boundary,0.10,42
+31,tabpfn,boundary,0.20,42
+31,xgboost,random,0.10,42
+31,xgboost,boundary,0.10,42
+31,tabpfn,prototype,0.10,42
+31,tabpfn,prototype,0.20,42

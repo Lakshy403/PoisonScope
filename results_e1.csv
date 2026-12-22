@@ -1,0 +1,11 @@
+dataset_id,model,attack,poison_rate,n_flipped,clean_accuracy,poisoned_accuracy,accuracy_drop
+31,tabpfn,random,0.05,40,0.735,0.72,0.015
+31,tabpfn,random,0.1,80,0.735,0.71,0.025
+31,tabpfn,random,0.2,160,0.735,0.7,0.035
+31,tabpfn,boundary,0.05,40,0.735,0.735,0.0
+31,tabpfn,boundary,0.1,80,0.735,0.735,0.0
+31,tabpfn,boundary,0.2,160,0.735,0.715,0.02
+31,xgboost,random,0.1,80,0.745,0.72,0.025
+31,xgboost,boundary,0.1,80,0.745,0.75,-0.005
+31,tabpfn,prototype,0.1,80,0.735,0.71,0.025
+31,tabpfn,prototype,0.2,160,0.735,0.665,0.07
